@@ -24,11 +24,11 @@ metadata:
 translation:
   authorization: self
   original_author: Humanread Founder
-  source_content_hash: 9264c7e524d518c43d109c9334a7992817065b747cbf0cf4b7cf6f7436973974
+  source_content_hash: b7f8953389996fb30d61d69d93d33e08047194b9baa389a1100ad3f71d014948
   source_novel_id: 3
   source_slug: the-page-between-us-f2be83
   source_title: 我們之間的頁
-  source_version_id: 4
+  source_version_id: 15
   target_language: en
   translator: Humanread Founder
 chapters:
@@ -36,12 +36,12 @@ chapters:
   title: Two Margins
   position: 1
   file: chapters/0001-133.html
-  format: sanitized-html
+  format: sandbox-html-css
 - id: 134
   title: Staircase of Echoes
   position: 2
   file: chapters/0002-134.html
-  format: sanitized-html
+  format: sandbox-html-css
 - id: 135
   title: The White Room
   position: 3
@@ -52,3 +52,13 @@ chapters:
   position: 4
   file: chapters/0004-136.html
   format: sanitized-html
+- id: 455
+  title: The Crease
+  position: 5
+  file: chapters/0005-455.html
+  format: sandbox-html-css
+- id: 456
+  title: The Unwritten Line
+  position: 6
+  file: chapters/0006-456.html
+  format: sandbox-html-css

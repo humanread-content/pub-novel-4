@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>html{color-scheme:light}body{margin:0;padding:1rem;overflow:auto;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:#17201c;background:#faf8f3}*{box-sizing:border-box}
+*{box-sizing:border-box}body{margin:0;background:#f7f2e8;color:#18221e;font-family:serif}.journey{min-height:180vh;padding:30px 20px 70vh}.instruction,.arrival{max-width:34em;margin:0 auto;line-height:1.9}.instruction{margin-bottom:42vh}.door{position:sticky;top:28%;width:min(82vw,560px);height:180px;margin:0 auto;border:1px solid #82796d;background:#fffdf7;display:grid;place-items:center;overflow:hidden}.door:before,.door:after{content:"";position:absolute;top:0;bottom:0;width:50%;background:#eee5d7}.door:before{left:0;transform-origin:left;animation:door-left 6s ease-in-out infinite alternate}.door:after{right:0;transform-origin:right;animation:door-right 6s ease-in-out infinite alternate}.door span{position:absolute;z-index:1;top:10px;left:0;right:0;text-align:center;font-size:13px;letter-spacing:.14em;color:#4f46e5}.passing{display:grid;gap:18vh;max-width:520px;margin:38vh auto;text-align:center;font-family:monospace;font-size:18px}.passing span:nth-child(odd){text-align:left}.passing span:nth-child(even){text-align:right}.arrival{margin-top:42vh;text-align:center}@keyframes door-left{to{transform:translateX(-82%)}}@keyframes door-right{to{transform:translateX(82%)}}@media(max-width:500px){.journey{padding-left:14px;padding-right:14px}.door{height:150px}.door span{font-size:11px}.passing{font-size:15px}}@media(prefers-reduced-motion:reduce){.door:before,.door:after{animation:none}.door:before{transform:translateX(-82%)}.door:after{transform:translateX(82%)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}</style></head><body>
+<main class="journey" aria-label="An unwritten door that can only be crossed by scrolling">
+  <p class="instruction">The final door has no handle. It says only: keep going down. The reader scrolls, lending them a little time.</p>
+  <div class="door"><span>ONE UNWRITTEN LINE</span></div>
+  <div class="passing" aria-label="Sentences passing through a fixed empty line">
+    <span>ELI: I carry the left.</span>
+    <span>LIN: I carry the right.</span>
+    <span>ELI: Who carries the middle?</span>
+    <span>LIN: The person reading.</span>
+  </div>
+  <p class="arrival">When the last sentence passes through the blank, the door remains where it was, yet blocks no one. The story does not fill it. The story learns to pass through.</p>
+</main>
+</body></html>
