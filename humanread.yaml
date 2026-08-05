@@ -1,0 +1,53 @@
+version: 1
+title: The Page Between Us
+slug: translation-3-en-be1faf
+summary: Eli wakes at the left edge of a living page and Lin at the right. Indentation
+  is movement, echoes are stairs, and blank space is a room; they must find a way
+  to meet without rewriting each other into the same person.
+cover_color: '#4F46E5'
+author: Humanread Founder
+metadata:
+  age_rating: all
+  content_warnings: ''
+  language: en
+  primary_genre: literary
+  secondary_genre: fantasy
+  serial_status: completed
+  tags:
+  - experimental fiction
+  - typographic narrative
+  - metafiction
+  - negative space
+  - short fiction
+  warning_level: none
+translation:
+  authorization: self
+  original_author: Humanread Founder
+  source_content_hash: 9264c7e524d518c43d109c9334a7992817065b747cbf0cf4b7cf6f7436973974
+  source_novel_id: 3
+  source_slug: the-page-between-us-f2be83
+  source_title: 我們之間的頁
+  source_version_id: 4
+  target_language: en
+  translator: Humanread Founder
+chapters:
+- id: 133
+  title: Two Margins
+  position: 1
+  file: chapters/0001-133.html
+  format: sanitized-html
+- id: 134
+  title: Staircase of Echoes
+  position: 2
+  file: chapters/0002-134.html
+  format: sanitized-html
+- id: 135
+  title: The White Room
+  position: 3
+  file: chapters/0003-135.html
+  format: sanitized-html
+- id: 136
+  title: One Line Wide
+  position: 4
+  file: chapters/0004-136.html
+  format: sanitized-html
